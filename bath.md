@@ -37,6 +37,8 @@ cd src/docker-glitch-soc/
 podman-compose up
 ```
 
+NOTE: podman is currently configured to start mastodon in rootless mode. This may cause problems.
+
 ## filesystem layout
 
 All data lives here:
@@ -47,6 +49,8 @@ mastodon/public on /mastodon/public type zfs (rw,relatime,xattr,posixacl)
 mastodon/postgres on /mastodon/postgres type zfs (rw,relatime,xattr,posixacl)
 mastodon/redis on /mastodon/redis type zfs (rw,relatime,xattr,posixacl)
 ```
+
+The ownership of those folders is weird because we're running podman in rootless mode.
 
 All automation lives in `~barista`.
 
