@@ -49,3 +49,5 @@ mastodon/redis on /mastodon/redis type zfs (rw,relatime,xattr,posixacl)
 ```
 
 All automation lives in `~barista`.
+
+All changes to `/etc` get committed to this repository every 15 minutes using https://github.com/tstromberg/commit-etc
